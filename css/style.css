@@ -1,0 +1,1030 @@
+:root {
+  --normal-black: #000;
+  --normal-white: #FFF;
+  --roman-red: #CD0000;
+  --scottish-blue: #0065bd;
+  --eleganBlue: #427ed1;
+  --lighter-blue: #4c8be0;
+  --darker-yellow: #ffaf00;
+  --coral-red: #FF7F50;
+  --emerald-green: #00C957;
+  --slate-blue: #7171C6;
+  --medium-purple: #8968CD;
+  --midnight-blue: #191970;
+  --aqua: #00FFFF;
+  --ruby-red: #e0115f;
+  --scarlet-red: #ff2400;
+  --JavaScript-yellow: #F5D733;
+  --elegantGrey: #3e3e3e;
+  --lightGrey: #4d4d4f;
+  --navy-blue: rgb(0, 22, 51);
+  --lime-green: rgb(166, 207, 66);
+  --midnight-blue: #191970;
+  --forest-green: #228B22;
+  --whole-foods-green: #00674b;
+  --recycling-green: #009900;
+  --pine-green: #01796F;
+  --cognac-brown: #834333;
+  --pine-gold: #dab970;
+  --olive-green: #808000;
+  --dark-green: #006400;
+}
+
+/* DEFAULT CLASSES */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  list-style: none;
+  color: inherit;
+}
+
+li {
+  list-style: none;
+}
+
+body {
+  font-family: "Figtree", sans-serif;
+  font-style: normal;
+  background-color: var(--pine-green);
+  color: var(--normal-white);
+}
+
+body::-webkit-scrollbar {
+  width: 15px;
+}
+
+body::-webkit-scrollbar-track {
+  /* background: var(--lime-green); */
+}
+
+body::-webkit-scrollbar-thumb {
+  /* background-color: var(--navy-blue);
+  border-radius: 2px;
+  border: 2px solid var(--normal-white);
+  transition:0.5s; */
+}
+
+body::-webkit-scrollbar-thumb:hover {
+  /* background: var(--elegantGrey); */
+}
+
+/* ALL PURPOSE CLASSES */
+
+.flex {
+  display: flex;
+}
+
+.justify-space-around {
+  justify-content: space-around;
+}
+
+.align-center {
+  align-items: center;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.hide {
+  display: none;
+}
+
+.blur {
+  filter: blur(8px);
+}
+
+.margin-top-5-em {
+  margin-top: 5em;
+}
+
+.margin-top-10-em {
+  margin-top: 10em;
+}
+
+.margin-bottom-5-em {
+  margin-bottom: 5em;
+}
+
+.margin-bottom-10-em {
+  margin-bottom: 10em;
+}
+
+.big {
+  font-size: 2em;
+}
+
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+
+/* NAVBAR START */
+/* NAVBAR START */
+/* NAVBAR START */
+/* NAVBAR START */
+/* NAVBAR START */
+
+header {
+  height: 300px;
+  width: 100%;
+  color: var(--normal-white);
+  border-bottom: 0.5px solid var(--cognac-brown);
+  background-image: url("../img/pines2.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  position: relative;
+  z-index: 1;
+}
+
+header:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 300px;
+  background-color: rgba(0, 0, 0, 0.1);
+  z-index: -1;
+  overflow: hidden;
+}
+
+/* THIS BECAUSE THE TOTAL HEIGHT OF THE HEADER IS 400px: 100 of NAV and 300 under-nav */
+header nav {
+  width:90%;
+  height:100px;
+  margin: 0 auto;
+  display: flex;
+}
+
+/* FIRST ELMENT IN NAVBAR - LOGO */
+header nav section:first-of-type {
+  width:5%;
+  height:100px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+header nav section:first-of-type img {
+  width:100px;
+  height:100%;
+}
+
+/* SECOND ELEMENT IN NAVBAR - MENU */
+header nav ul {
+  width:95%;
+  height:100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+header nav ul li {
+  font-size: 1.3em;
+  color:var(--normal-white);
+  padding:0.7em 2.5em;
+  background-color: var(--pine-green);
+  border: 1px solid var(--cognac-brown);
+}
+
+header nav ul li:hover {
+  color: var(--pine-gold);
+  transition: 0.2s;
+}
+
+.menu-on {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: flex-start;
+  height: 350px;
+  width: 150px;
+  background-color: var(--normal-white);
+  border-radius: 10px;
+  z-index: 100;
+}
+
+.menu-off {
+  /* margin-top: 350px; */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+#invisible-burger {
+  display: none;
+}
+
+/* NAVBAR END */
+/* NAVBAR END */
+/* NAVBAR END */
+/* NAVBAR END */
+/* NAVBAR END */
+
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+
+/* THIS BECAUSE THE TOTAL HEIGHT OF THE HEADER IS 400px: 100 of NAV and 300 under-nav */
+header .under-nav {
+  width:90%;
+  height:200px;
+  margin:0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* TOP */
+header .under-nav .top {
+  height: 70%;
+  width:100%;
+  display: flex;
+}
+
+header .under-nav .top section {
+  display: flex;
+  height:100%;
+}
+
+/* THE WIDTH OF THE CONTAINERS OF THE 2 CHEVRONS */
+header .under-nav .top section:first-child,
+header .under-nav .top section:last-child {
+  width:10%;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+/* THE WIDTH OF THE MIDDLE CONTAINER OF THE TEXT  */
+header .under-nav .top section:nth-child(2) {
+  width:80%;
+  justify-content: center;
+  align-items: center;
+}
+
+header .under-nav .top section i {
+  font-size: 3em;
+  cursor: pointer;
+  color: var(--normal-white);
+  padding: 0.5em 1em;
+  background-color: rgba(34, 139, 34, 0.6);
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* THESE CLASSES ARE NEEDED TO JS TO MAKE THE CAROUSEL WORK */
+
+header .under-nav div.top .sentences {
+  width:100%;
+  height:100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+header .under-nav div.top .sentences h1 {
+  font-size:3em;
+  text-align: center;
+  color: var(--normal-white);
+  padding: 0.5em 1em;
+  background-color: rgba(34, 139, 34, 0.6);
+  border-radius: 10px;
+}
+
+header .under-nav div.top .phrase {
+  display: none;
+}
+
+header .under-nav div.top .active {
+  display: block;
+}
+
+/* BOTTOM */
+header .under-nav div.bottom {
+  height: 30%;
+  width:100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+header .under-nav .bottom i {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height:100%;
+  margin-right: 20px;
+  font-size: 2em;
+  color: var(--pine-green);
+  cursor: pointer;
+}
+
+header .under-nav .bottom i:last-of-type {
+  margin:0;
+}
+
+
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+
+/* MAIN START */
+/* MAIN START */
+/* MAIN START */
+/* MAIN START */
+/* MAIN START */
+
+/* CONTAINER START*/
+/* CONTAINER START*/
+/* CONTAINER START*/
+/* CONTAINER START*/
+/* CONTAINER START*/
+
+main .container {
+  width: 100%;
+  height: 600px;
+  min-height: 600px;
+  margin-top: 101px;
+}
+
+main .container section {
+  width:90%;
+  height:100%;
+  margin:0 auto;
+  display: flex;
+}
+
+main .container section .container-left {
+  width:50%;
+  height: 100%;
+}
+
+main .container section .container-left #slider {
+  width:100%;
+  height:100%;
+  padding:5px;
+  box-shadow: 0 0 20px rgba(0,0,0,1);
+  position:relative;
+ }
+ 
+main .container section .container-left #slider .slide {
+  list-style:none;
+}
+
+main .container section .container-left #slider > li {
+  position:absolute;
+  top:5px;
+  left:5px;
+  right:5px;
+  bottom:5px;
+  
+}
+
+main .container section .container-left #slider .slide img {
+  height: 100%;
+  width:100%;
+  border-radius: 10px;
+}
+
+main .container section .container-right {
+  width:50%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+main .container section .container-right .text {
+  width: 90%;
+  height: 10%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+main .container section .container-right .text h2 {
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+main .container section .container-right .text h3 {
+  font-size: 1.5em;
+}
+
+main .container section .container-right p {
+  width:90%;
+  height:80%;
+  margin:0 auto;
+  display: flex;
+  align-items: center;
+  line-height: 35px;
+}
+
+main .container section .container-right .btn-container {
+  width:90%;
+  height:10%;
+  display: flex;
+  align-items: flex-end;
+  margin:0 auto;
+}
+
+main .container section .container-right .btn-container a {
+  padding:1em 6em;
+  background-color: var(--cognac-brown);
+  border-radius: 10px;
+}
+
+/* CONTAINER END*/
+/* CONTAINER END*/
+/* CONTAINER END*/
+/* CONTAINER END*/
+/* CONTAINER END*/
+
+/* BANNER START*/
+/* BANNER START*/
+/* BANNER START*/
+/* BANNER START*/
+/* BANNER START*/
+
+main .banner {
+  width:100%;
+  height:400px;
+  margin:100px 0px 0px 0px;
+  background-image: linear-gradient(-45deg, var(--whole-foods-green), var(--olive-green), var(--dark-green), var(--cognac-brown));
+  background-size: 400% 400%;
+  animation: gradient 7s ease infinite;
+}
+
+@keyframes gradient {
+	0% {
+		background-position: 0% 50%;
+	}
+	50% {
+		background-position: 100% 50%;
+	}
+	100% {
+		background-position: 0% 50%;
+	}
+}
+
+main .banner .top {
+  height:10%;
+  width:100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding-top:20px;
+}
+
+main .banner section {
+  width:90%;
+  height:90%;
+  margin:0 auto;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+main .banner section div {
+  width:100%;
+  height:100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+main .banner section .one span,
+main .banner section .two span,
+main .banner section .three span,
+main .banner section .four span,
+main .banner section .five span {
+  width: 90%;
+  height: 60%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border:3px solid var(--pine-green);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+main .banner section .one span {
+  background-image: url("../img/1.jpg");
+}
+
+main .banner section .two span {
+  background-image: url("../img/2.jpg");
+}
+
+main .banner section .three span {
+  background-image: url("../img/3.jpg");
+}
+
+main .banner section .four span {
+  background-image: url("../img/4.jpg");
+}
+
+main .banner section .five span {
+  background-image: url("../img/5.jpg");
+}
+
+/* BANNER END*/
+/* BANNER END*/
+/* BANNER END*/
+/* BANNER END*/
+/* BANNER END*/
+
+/* MAIN END */
+/* MAIN END */
+/* MAIN END */
+/* MAIN END */
+/* MAIN END */
+
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+
+/* FOOTER START */
+/* FOOTER START */
+/* FOOTER START */
+/* FOOTER START */
+/* FOOTER START */
+
+footer {
+  height:500px;
+  min-height:500px;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--pine-green);
+}
+
+footer .top-footer {
+  width: 70%;
+  height: 88%;
+  margin: 0 auto;
+  display: flex;
+}
+
+/* TOP IS DIVIDED INTO 3 */
+footer .top-footer .left,
+footer .top-footer .middle,
+footer .top-footer .right {
+  width:calc(100% / 3);
+  height:100%;
+}
+
+/* (1) - LEFT */
+footer .top-footer .left {
+  padding-top: 20px;
+}
+
+footer .top-footer .left .titles {
+  display: flex;
+  flex-direction: column;
+  height: 20%;
+  width:100%;
+  justify-content: space-between;
+}
+
+footer .top-footer .left form {
+  height: 80%;
+  width:100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+
+footer .top-footer .left form input,
+footer .top-footer .left textarea,
+footer .top-footer .left .form-submit-container {
+  width:50%;
+}
+
+footer .top-footer .left .form-submit-container input[type="submit"] {
+  background-color: var(--cognac-brown);
+  color: white;
+  border-radius: 5px;
+  border: none;
+  transition: 0.5s;
+  font-size: 1.2em;
+  font-weight: bold;
+  width: 100%;
+  height: 2em;
+  cursor: pointer;
+}
+
+footer .top-footer .left .form-submit-container input[type="submit"]:hover {
+  background-color: var(--forest-green);
+  color: var(--pine-gold);
+  border:1px solid var(--cognac-brown);
+}
+
+/* (2) - MIDDLE */
+footer .top-footer .middle {
+  padding-top: 20px;
+}
+
+footer .top-footer .middle .titles {
+  height:20%;
+  width:100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+footer .top-footer .middle ul {
+  height: 80%;
+  width:100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+
+footer .top-footer .middle ul li {
+  list-style-type:square;
+  list-style-position: inside;
+  transition: 0.4s;
+}
+
+footer .top-footer .middle ul li:hover {
+  color: var(--pine-gold);
+}
+
+/* (3) - RIGHT */
+footer .top-footer .right {
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* THE PART WHERE THE LOGO IS (see below for details) */
+footer .top-footer .right .top {
+  width:100%;
+  height:70%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+footer .top-footer .right .top section {
+  width:200px;
+  height:200px;
+  border-radius: 100%;
+  background-image: url("../img/pine.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color:var(--forest-green);
+  border:2px solid var(--cognac-brown);
+}
+
+/* THE PART WHERE THE LOGOS OF PHOEN AND EMAIL ARE */
+footer .top-footer .right .bottom {
+  width:100%;
+  height:30%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+
+}
+
+/* PHONE AND EMAIL TEXT (icon and text)*/
+footer .top-footer .right .bottom .phone span,
+footer .top-footer .right .bottom .email span {
+  font-size: 1.4em;
+}
+
+
+footer .top-footer .right .bottom .phone span:last-of-type,
+footer .top-footer .right .bottom .email span:last-of-type {
+  margin-left: 5px;
+}
+
+/* UNDER FOOTER (COPYRIGHT) */
+
+footer .under-footer {
+  width:100%;
+  height:12%;
+  margin: 0 auto;
+  background-color: var(--cognac-brown);
+}
+
+footer .under-footer p {
+  width:100%;
+  height: 100%;
+  font-size: 1.3em;
+  letter-spacing: 3px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* FOOTER END */
+/* FOOTER END */
+/* FOOTER END */
+/* FOOTER END */
+/* FOOTER END */
+
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+
+/* LARGE - MEDIA QUERY START */
+/* LARGE - MEDIA QUERY START */
+/* LARGE - MEDIA QUERY START */
+/* LARGE - MEDIA QUERY START */
+/* LARGE - MEDIA QUERY START */
+
+@media screen and (max-width: 1616px) {
+  
+}
+
+/* LARGE - MEDIA QUERY END */
+/* LARGE - MEDIA QUERY END */
+/* LARGE - MEDIA QUERY END */
+/* LARGE - MEDIA QUERY END */
+/* LARGE - MEDIA QUERY END */
+
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+
+/* MEDIUM - MEDIA QUERY START */
+/* MEDIUM - MEDIA QUERY START */
+/* MEDIUM - MEDIA QUERY START */
+/* MEDIUM - MEDIA QUERY START */
+/* MEDIUM - MEDIA QUERY START */
+
+@media screen and (max-width: 1316px) and (max-width: 1023px) {
+  
+}
+
+/* MEDIUM - MEDIA QUERY END */
+/* MEDIUM - MEDIA QUERY END */
+/* MEDIUM - MEDIA QUERY END */
+/* MEDIUM - MEDIA QUERY END */
+/* MEDIUM - MEDIA QUERY END */
+
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+
+/* SMALL - MEDIA QUERY START */
+/* SMALL - MEDIA QUERY START */
+/* SMALL - MEDIA QUERY START */
+/* SMALL - MEDIA QUERY START */
+/* SMALL - MEDIA QUERY START */
+
+@media screen and (max-width: 1024px) and (orientation: portrait) {
+  
+  header {
+    height: 200px;
+    width:100%;
+  }
+  
+  header:before {
+    width: initial;
+    height: initial;
+  }
+  
+  header nav {
+    width:95%;
+    height:50%;
+    margin:0 auto;
+    flex-direction: row;
+    position: relative;
+  }
+  
+  header section.logo-container {
+    width:100% !important;
+    height:initial;
+    display: flex;
+  }
+  
+  header nav ul {
+    width:initial;
+    height:initial;
+    position: absolute;
+    top:0;
+    right:0;
+  }
+  
+  header nav ul li {
+    border:none;
+    padding:0;
+    background-color: initial;
+  }
+  
+  header nav ul li.gone {
+    display:none;
+  }
+  
+  header .under-nav {
+    width:95%;
+    height:50%;
+  }
+  
+  header .under-nav .top {
+    font-size: 0.8em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  /* THE WIDTH OF THE 2 CHEVRONS REDUCES */
+  header .under-nav .top section:nth-child(1),
+  header .under-nav .top section:nth-child(3) {
+    width:initial;
+  }
+  
+  /* THE WIDTH OF THE THE LONG SENTENCES INCREASES */
+  header .under-nav .top section:nth-child(2) {
+    width:initial;
+  }
+  
+  header .under-nav .top section i,
+  header .under-nav div.top .sentences h1 {
+    font-size: 2em;
+  }
+  
+  header .under-nav .top section i {
+    padding: 0.3em 0.7em;
+  }
+  
+  header .under-nav div.bottom {
+    display: none;
+  }
+  
+  header .drop-links.menu-off {
+    width: 100%;
+    height: initial;
+  }
+  
+  #invisible-burger {
+    font-size: 5px;
+    display: block;
+    color: var(--normal-white);
+    position: absolute;
+    top:0;
+    right:0;
+  }
+
+  #invisible-burger .dropdown {
+    position:relative;
+    padding: 10px;
+  }
+
+  #invisible-burger .dropdown li {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    margin: 0;
+    font-size: 60%;
+    color: var(--normal-black);
+  }
+
+  #invisible-burger .dropdown li:hover {
+    background-color: lime;
+    border-radius: 5px;
+  }
+  
+  #invisible-burger .drop-links {
+    font-size: 30px;
+  }
+  
+  main .container {
+    margin-top: 70px;
+    height: initial;
+    min-height: initial;
+  }
+  
+  main .container section {
+    flex-direction: column;
+    width:95%;
+  }
+  
+  main .container section .container-left,
+  main .container section .container-right,
+  main .container section .container-right .text,
+  main .container section .container-right p,
+  main .container section .container-right .btn-container {
+    width:100%;
+  }
+  
+  main .container section .container-left #slider {
+    height: 400px;
+  }
+  
+  main .container section .container-right .text,
+  main .container section .container-right p,
+  main .container section .container-right .btn-container {
+    margin-top: 20px;
+  }
+  
+  main .container section .container-right .btn-container {
+    justify-content: center;
+  }
+  
+  main .banner {
+    height:2000px;
+    min-height: 2000px;
+  }
+  
+  main .banner .top {
+    height:5%;
+    padding-top: 0;
+  }
+  
+  main .banner section {
+    width:95%;
+    height:90%;
+    margin: 0 auto;
+    flex-direction: column;
+  }
+  
+  main .banner section div {
+    height:100%;
+    width:100%;
+  }
+  
+  main .banner section .one span, 
+  main .banner section .two span, 
+  main .banner section .three span, 
+  main .banner section .four span, 
+  main .banner section .five span {
+    height:100%;
+    width:100%;
+  }
+  
+  footer {
+    height: 1000px;
+    min-height: 1000px;
+  }
+  
+  footer .top-footer,
+  footer .bottom-footer {
+    width: 95%;
+    flex-direction: column;
+
+  }
+  
+  footer .top-footer .left, 
+  footer .top-footer .middle, 
+  footer .top-footer .right {
+    display: flex;
+    flex-direction: column;
+    width:100%;
+  }
+  
+  footer .top-footer .right .top {
+    justify-content: flex-start;
+  }
+  
+  footer .top-footer .right .top section {
+    width: 150px;
+    height: 150px;
+    border: 0.5px solid var(--cognac-brown);
+  }
+  
+  footer .top-footer .right .bottom {
+    margin-bottom: 20px;
+  }
+  
+  footer .under-footer p {
+    font-size: 1em;
+    letter-spacing: 1px;
+  }
+  
+}
+	
+/* SMALL - MEDIA QUERY END */
+/* SMALL - MEDIA QUERY END */
+/* SMALL - MEDIA QUERY END */
+/* SMALL - MEDIA QUERY END */
+/* SMALL - MEDIA QUERY END */
